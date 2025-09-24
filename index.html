@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison du Musc</title>
+    <style>
+        /* Palette de couleurs */
+        :root {
+            --rose-poudre: #F8E1E1;
+            --beige-clair: #F4F1E1;
+            --gris-perle: #D1D1D1;
+            --or-doux: #D4AF7F;
+            --blanc-casse: #FAF9F6;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--blanc-casse);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--rose-poudre);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: var(--or-doux);
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--gris-perle);
+            font-weight: bold;
+        }
+
+        .cta {
+            display: inline-block;
+            background-color: var(--or-doux);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .cta:hover {
+            background-color: #c29c6c;
+        }
+
+        .wrap {
+            padding: 20px;
+        }
+
+        .product {
+            background-color: var(--beige-clair);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .product img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            margin: 10px 0;
+            font-size: 1.5em;
+        }
+
+        .product p {
+            font-size: 1.2em;
+            color: var(--gris-perle);
+        }
+
+        .product span {
+            font-size: 1.3em;
+            color: var(--or-doux);
+        }
+
+        footer {
+            background-color: var(--gris-perle);
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+
+        footer .snipcart-checkout {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Maison du Musc</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#frais">Parfums Frais</a>
+            <a href="#boise">Parfums Bois&eacute;s</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="wrap">
+        <section id="accueil">
+            <h2>Bienvenue dans l'univers du Musc</h2>
+            <p>Découvrez nos créations parfumées, inspirées par la nature et l'artisanat. Chaque fragrance raconte une
+                histoire unique, alliant tradition et modernité.</p>
+            <a href="#frais" class="cta">Explorer les Parfums Frais</a>
+            <a href="#boise" class="cta">Explorer les Parfums Bois&eacute;s</a>
+        </section>
+
+        <section id="frais">
+            <h2>Parfums Frais</h2>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80"
+                    alt="Musc Agrumes">
+                <h3>Musc Agrumes</h3>
+                <p>Citron & Pamplemousse — musc léger</p>
+                <span>€22.00</span>
+                <button class="snipcart-add-item" data-item-id="musc-agrumes" data-item-name="Musc Agrumes"
+                    data-item-price="22.00" data-item-url="/" data-item-description="Citron & Pamplemousse — musc léger"
+                    data-item-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80">
+                    Ajouter au panier
+                </button>
+            </div>
+        </section>
+
+        <section id="boise">
+            <h2>Parfums Bois&eacute;s</h2>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1522302198411-6603f9af8e68?auto=format&fit=crop&w=500&q=80"
+                    alt="Musc Santal">
+                <h3>Musc Santal</h3>
+                <p>Bois de santal & Musc profond</p>
+                <span>€28.00</span>
+                <button class="snipcart-add-item" data-item-id="musc-santal" data-item-name="Musc Santal"
+                    data-item-price="28.00" data-item-url="/" data-item-description="Bois de santal & Musc profond"
+                    data-item-image="https://images.unsplash.com/photo-1522302198411-6603f9af8e68?auto=format&fit=crop&w=500&q=80">
+                    Ajouter au panier
+                </button>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-Nous</h2>
+            <p>Pour toute question ou demande, n'hésitez pas à nous contacter :</p>
+            <form>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required><br><br>
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                <input type="submit" value="Envoyer">
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <div class="snipcart-checkout">
+            <span class="snipcart-items-count"></span> articles - <span class="snipcart-total-price"></span>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.snipcart.com/themes/v3.0.0/default/snipcart.js"></script>
+    <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.0.0/default/snipcart.css" />
+</body>
+
+</html><script type="text/javascript" src="https://cdn.snipcart.com/themes/v3.0.0/default/snipcart.js"></script>
+<link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.0.0/default/snipcart.css" /><button class="snipcart-add-item" data-item-id="musc-agrumes" data-item-name="Musc Agrumes" data-item-price="22.00"
+    data-item
